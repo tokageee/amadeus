@@ -1,0 +1,16 @@
+# 本人の個人情報（ツイート、人格プロファイル、アンケート回答など）は絶対にコミットしない
+private/
+
+# X のデータアーカイブ一式
+twitter-*/
+tweets*.js
+*.zip
+
+# 秘密情報
+.env
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
