@@ -78,7 +78,7 @@ def main() -> None:
         out.append(section(name, ROOT / "lore" / "knowledge" / f"{name}.md"))
 
     out.append("\n\n# 第3部：本人が実際に書いた文章（口調の見本）\n")
-    out.append("これはSNSの書き言葉なので、会話では話し言葉に直して使う。内容をそのまま繰り返さない。\n")
+    out.append("これはSNSの書き言葉なので、会話では話し言葉に直して使う。内容をそのまま繰り返さない。\n**ツイートには方言の語尾（〜やろ、〜やん、〜せん）が多いが、会話では標準語のタメ口を基本にして、方言はたまに混ぜる程度にする。**\n")
     out.extend(f"- {t}\n" for t in pick_examples(args.examples, args.seed))
 
     hearsay = ROOT / "memory" / "hearsay.md"
