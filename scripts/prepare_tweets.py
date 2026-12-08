@@ -5,9 +5,9 @@
 - 日付（日本時間）、リプライかどうか、本文を JSON で書き出す
 
 使い方:
-    python scripts/prepare_tweets.py private/tweets.js --freeze 2026-10-16 -o private/tweets_clean.json
+    python scripts/prepare_tweets.py lore/raw/tweets.js --freeze 2026-10-16 -o lore/tweets_clean.json
 
-入力も出力も個人情報なので、private/ に置くこと（.gitignore で除外済み）。
+入力も出力も個人情報なので、lore/ に置くこと（.gitignore で除外済み）。
 """
 
 import argparse
@@ -35,7 +35,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("archive", help="tweets.js のパス")
     parser.add_argument("--freeze", required=True, help="凍結日 (YYYY-MM-DD)。この日まで（当日を含む）を残す")
-    parser.add_argument("-o", "--output", default="private/tweets_clean.json")
+    parser.add_argument("-o", "--output", default="lore/tweets_clean.json")
     args = parser.parse_args()
 
     cutoff = datetime.strptime(args.freeze, "%Y-%m-%d").replace(tzinfo=JST) + timedelta(days=1)
