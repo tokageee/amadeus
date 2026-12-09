@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # 優先度の高い順に並べる（safety が最優先）
 PERSONA_FILES = ["safety", "self", "templates", "triggers", "speech", "values"]
-KNOWLEDGE_FILES = ["life", "people", "anime", "starrail", "pachinko"]
+KNOWLEDGE_FILES = ["life", "people", "anime", "starrail", "genshin", "pachinko", "drinks"]
 
 # 口調の見本から外すもの：本気の落ち込み、差別語、個人が特定されそうなもの
 EXCLUDE = re.compile(
